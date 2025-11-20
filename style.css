@@ -1,0 +1,203 @@
+.Logo {
+  border: 10px dotted black;
+  border-radius: 50%;
+  border-top: 10px dotted rgba(89, 152, 255);
+  border-bottom: 10px dotted rgba(89, 152, 255);
+  width: 0px;
+  height: 0px;
+  animation: spin 1s linear infinite;
+  margin: 10px auto;
+  transition: all 1s;
+  background: url(https://user-images.githubusercontent.com/50569315/129432056-0e3b6d80-25b3-4ec5-a1f0-1b5f5493b749.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+body {
+  background-image: url(https://user-images.githubusercontent.com/50569315/129432056-0e3b6d80-25b3-4ec5-a1f0-1b5f5493b749.png);
+  background-size: cover;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+table tr td {
+  width: 42px;
+  height: 42px;
+  border: 2px solid white;
+}
+.Periodic {
+  border-collapse: collapse;
+  border: 3px solid white;
+}
+.extra {
+  height: 25px;
+  font-family: sans-serif;
+  cursor: pointer;
+}
+.Logo:hover {
+  width: 200px;
+  height: 200px;
+  animation: spin 10s linear infinite;
+}
+.blank {
+  border: none;
+}
+fieldset {
+  background: rgba(89, 152, 255, 0.5);
+  border: solid black;
+  transition: all 0.8s;
+  width: 920px;
+  text-align: center;
+  margin: auto;
+}
+fieldset:hover {
+  background: rgba(89, 152, 255, 0.6);
+  border: solid white;
+}
+.nonmetal {
+  width: 42px;
+  height: 42px;
+  background: rgba(216, 216, 39, 0.5);
+  transition: all 0.2s;
+}
+.nonmetal:hover {
+  background: rgb(216, 216, 39);
+  text-shadow: 0 0 20px black;
+}
+
+.metal {
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 83, 40, 0.5);
+  transition: all 0.2s;
+}
+.metal:hover {
+  background: rgb(255, 83, 40);
+  text-shadow: 0 0 20px black;
+}
+#metals:hover + .metal {
+  background: rgb(255, 83, 40);
+  text-shadow: 0 0 20px black;
+}
+.transition {
+  width: 42px;
+  height: 42px;
+  background: rgba(0, 191, 216, 0.5);
+  transition: all 0.2s;
+}
+.transition:hover {
+  background: rgba(0, 191, 216);
+  text-shadow: 0 0 20px black;
+}
+.la-ac {
+  width: 42px;
+  height: 42px;
+  background: rgba(50, 255, 78, 0.5);
+  transition: 0.2s;
+}
+.la-ac:hover {
+  background: rgba(50, 255, 78);
+  text-shadow: 0 0 20px black;
+}
+.post-transitionmetals {
+  background: rgba(50, 255, 78, 0.5);
+  padding: 5px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.post-transitionmetals:hover {
+  background: rgba(50, 255, 78);
+}
+.group {
+  width: 0px;
+  height: 0px;
+  text-align: center;
+  font-weight: bold;
+  transition: all 0.5s;
+  border: none;
+  font-size: 0px;
+  color: white;
+  cursor: pointer;
+}
+table:hover .group {
+  font-size: 13px;
+  border: 2px solid white;
+}
+.preiod {
+  width: 5px;
+  height: 42px;
+  text-align: center;
+  font-weight: bold;
+  transition: all 0.5s;
+  border: none;
+  font-size: 0px;
+  color: white;
+  cursor: pointer;
+}
+table:hover .preiod {
+  font-size: 15px;
+  border: 2px solid white;
+}
+.blank2 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 0px;
+  transition: all 0.5s;
+  color: white;
+}
+table:hover .blank2 {
+  font-size: 15px;
+}
+#metals {
+  background: rgba(255, 83, 40, 0.5);
+  padding: 5px;
+  font-size: 10px;
+  cursor: pointer;
+}
+#metals:hover {
+  width: 50px;
+  height: 50px;
+  background: rgb(255, 83, 40);
+}
+.nonmetals {
+  background: rgba(216, 216, 39, 0.5);
+  padding: 5px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.nonmetals:hover {
+  width: 50px;
+  height: 50px;
+  background: rgb(216, 216, 39);
+}
+.transitionmetals {
+  background: rgba(0, 191, 216, 0.5);
+  padding: 5px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.transitionmetals:hover {
+  width: 50px;
+  height: 50px;
+  background: rgba(0, 191, 216);
+}
+.preiod:hover {
+  background: lightgreen;
+}
+.group:hover {
+  background: lightblue;
+}
